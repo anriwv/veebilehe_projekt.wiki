@@ -12,6 +12,6 @@ Veebileht tutvustab reisi võimalusi erinevatel aastaaegadel.
 
 Tiimisisene tööjaotus:
 
-* Anri- esileht ja kevade leht
+* Anri- avaleht ja kevade leht
 * Hardy- talve leht
 * Fjodor- sügise leht
